@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnHub | Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER: branding + navigation -->
+  <header class="site-header">
+    <div class="brand">
+      <h1>LearnHub</h1>
+      <p>Student Learning Resource Platform</p>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#resources">Resources</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#media">Multimedia</a></li>
+        <li><a href="#announcements">Announcements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-wrapper">
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+
+      <!-- Section 1: Resource cards (Flexbox) -->
+      <section id="resources" class="section">
+        <h2>Study Resources</h2>
+        <p>Browse our collection of notes, guides and practice material to support your studies.</p>
+
+        <div class="card-group">
+          <article class="card">
+            <img src="images/notes.jpg" alt="Student writing lecture notes in a notebook">
+            <h3>Lecture Notes</h3>
+            <p>Organised summaries of every lecture, ready for revision.</p>
+            <a href="https://developer.mozilla.org" class="card-link">Read more &rarr;</a>
+          </article>
+
+          <article class="card">
+            <img src="images/library.jpg" alt="Rows of bookshelves in a university library">
+            <h3>Reference Books</h3>
+            <p>Recommended textbooks and e-books for each subject.</p>
+            <a href="https://www.khanacademy.org" class="card-link">Browse books &rarr;</a>
+          </article>
+
+          <article class="card">
+            <img src="images/study.png" alt="A laptop and open notebook on a study desk">
+            <h3>Practice Quizzes</h3>
+            <p>Test yourself with quizzes after each module.</p>
+            <a href="https://www.w3schools.com" class="card-link">Start quiz &rarr;</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 2: Courses (CSS Grid) -->
+      <section id="courses" class="section">
+        <h2>Courses &amp; Modules</h2>
+        <p>Follow the modules in order for the best learning path.</p>
+
+        <div class="course-grid">
+          <article class="course-card featured">
+            <h3>Module 1: Web Fundamentals</h3>
+            <ul>
+              <li>How the web works</li>
+              <li>HTML document structure</li>
+              <li>Semantic elements</li>
+            </ul>
+          </article>
+
+          <article class="course-card">
+            <h3>Module 2: CSS Styling</h3>
+            <ul>
+              <li>Selectors and colours</li>
+              <li>Box model</li>
+              <li>Typography</li>
+            </ul>
+          </article>
+
+          <article class="course-card">
+            <h3>Module 3: Flexbox &amp; Grid</h3>
+            <ul>
+              <li>Flex containers</li>
+              <li>Grid layouts</li>
+              <li>Alignment and spacing</li>
+            </ul>
+          </article>
+
+          <article class="course-card">
+            <h3>Module 4: Responsive Design</h3>
+            <ul>
+              <li>Media queries</li>
+              <li>Mobile-first design</li>
+              <li>Testing on devices</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 3: Multimedia -->
+      <section id="media" class="section">
+        <h2>Multimedia Learning</h2>
+
+        <figure class="media-figure">
+          <img src="images/library.jpg" alt="Wide view of the campus library reading room">
+          <figcaption>Figure 1: Our campus library offers quiet study spaces open until 9 PM.</figcaption>
+        </figure>
+
+        <div class="media-grid">
+          <article class="media-item">
+            <h3>Video Lesson: HTML Basics</h3>
+            <video controls poster="images/video-poster.jpg" width="100%">
+              <source src="media/html-basics.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </article>
+
+          <article class="media-item">
+            <h3>Audio Lesson: Study Tips</h3>
+            <audio controls>
+              <source src="media/study-tips.mp3" type="audio/mpeg">
+              Your browser does not support the audio element.
+            </audio>
+            <p>A short podcast on planning your week and managing exam stress.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 4: Announcements -->
+      <section id="announcements" class="section">
+        <h2>Announcements</h2>
+        <article>
+          <h3>Mid-term exams begin soon</h3>
+          <p>Check the timetable and make sure your modules are up to date.</p>
+        </article>
+        <article>
+          <h3>New library hours</h3>
+          <p>The library now stays open until 9 PM on weekdays.</p>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <h2>Quick Info</h2>
+      <h3>Useful Links</h3>
+      <ul>
+        <li><a href="https://developer.mozilla.org">MDN Web Docs</a></li>
+        <li><a href="https://www.w3schools.com">W3Schools</a></li>
+        <li><a href="https://www.khanacademy.org">Khan Academy</a></li>
+      </ul>
+      <h3>Upcoming Deadlines</h3>
+      <ul>
+        <li>Assignment 1: Week 1 Workshop</li>
+        <li>Quiz 1: HTML &amp; CSS</li>
+      </ul>
+    </aside>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-col">
+      <h3>About LearnHub</h3>
+      <p>A free platform giving students access to learning materials and academic resources.</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#resources">Resources</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#media">Multimedia</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col" id="contact">
+      <h3>Contact</h3>
+      <p>Email: support@learnhub.example</p>
+      <p>Phone: +977 1 000000</p>
+    </div>
+
+    <p class="copyright">&copy; 2026 LearnHub. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
